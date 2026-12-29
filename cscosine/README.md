@@ -8,7 +8,7 @@ repository is upstream.
 |---|---|
 | Upstream | <https://github.com/TartanLlama/expected> |
 | Base | upstream tag `v1.3.1` (also in this repository) |
-| Our changes | `git log v1.3.1..dev` |
+| Our changes | `git log v1.3.1..main` |
 | Our releases | tags `v1.3.1-cs.<n>`, see [CHANGELOG.md](CHANGELOG.md) |
 | License | upstream's (CC0-1.0) |
 
@@ -25,5 +25,5 @@ Upstream's `.github/` stays as it is: GitHub Actions is disabled on this reposit
 ## Syncing with a new upstream release
 
 Fetch the new upstream tag (`git fetch https://github.com/TartanLlama/expected.git refs/tags/<new>:refs/tags/<new>`), rebase our commits on
-it (`git rebase --onto <new> v1.3.1 dev`), drop those upstream has absorbed, build through third_party_base_libs,
+it (`git rebase --onto <new> v1.3.1 main`), drop those upstream has absorbed, build through third_party_base_libs,
 then tag `v<new without v>-cs.1`.
